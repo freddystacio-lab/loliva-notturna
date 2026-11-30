@@ -79,3 +79,13 @@ Antes de convertirlo en un sitio comercial real se debe revisar el contenido leg
 ## Para continuar con una IA
 
 Este README es la entrada portable. Para las reglas locales, lee `AGENTS.md`; para el mapa de producto y sus fuentes de verdad, `docs/PROJECT_CONTEXT.md`; para el estado de la última sesión, `docs/SESSION_HANDOFF.md`. No trates esta demo ficticia como un restaurante real ni como un sistema listo para producción.
+
+## Cómo se desarrolló este proyecto
+
+Flujo **asistido por IA con especificación previa**: el mapa de producto y sus fuentes
+de verdad están en [`docs/PROJECT_CONTEXT.md`](docs/PROJECT_CONTEXT.md), las reglas
+duraderas en [`AGENTS.md`](AGENTS.md) y el estado de cada sesión en
+[`docs/SESSION_HANDOFF.md`](docs/SESSION_HANDOFF.md).
+
+**Mi rol:** definir el alcance de cada funcionalidad (reservas, anonimización de datos,
+políticas RLS), revisar los cambios y validar las pruebas antes de aceptarlos.
