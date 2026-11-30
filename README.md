@@ -75,3 +75,7 @@ El proyecto está preparado para Vercel y Supabase. Configura un programador aut
 No se ha publicado ni conectado a servicios externos desde este repositorio.
 
 Antes de convertirlo en un sitio comercial real se debe revisar el contenido legal, configurar dominio y correo, validar los flujos con el restaurante y realizar una revisión jurídica de protección de datos.
+
+## Para continuar con una IA
+
+Este README es la entrada portable. Para las reglas locales, lee `AGENTS.md`; para el mapa de producto y sus fuentes de verdad, `docs/PROJECT_CONTEXT.md`; para el estado de la última sesión, `docs/SESSION_HANDOFF.md`. No trates esta demo ficticia como un restaurante real ni como un sistema listo para producción.
